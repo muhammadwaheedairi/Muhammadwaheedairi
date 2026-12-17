@@ -2,7 +2,7 @@
 
 📍 **Karachi ↔ Pakistan** | 💻 **Full-Stack Developer** | 🤖 **AI Agent Developer**
 
-Building AI agents that replace manual work. Vendor lock-in-free, always. You keep the code, the data, the servers.
+I build AI agents, MCP servers and RAG systems that take over repetitive support, sales and back-office work. They answer from your own data and show their sources.
 
 [![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/docs/)
 [![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white)](https://nextjs.org/docs)
@@ -10,6 +10,7 @@ Building AI agents that replace manual work. Vendor lock-in-free, always. You ke
 [![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://docs.python.org/3/)
 [![OpenAI](https://img.shields.io/badge/-OpenAI_Agents_SDK-412991?style=flat-square&logo=openai&logoColor=white)](https://openai.github.io/openai-agents-python/)
 [![MCP](https://img.shields.io/badge/-MCP-orange?style=flat-square)](https://gofastmcp.com/)
+
 [![Cloudflare Workers](https://img.shields.io/badge/-Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)](https://developers.cloudflare.com/workers/)
 [![Neon](https://img.shields.io/badge/-Neon-00E599?style=flat-square&logoColor=black)](https://neon.com/docs)
 [![pgvector](https://img.shields.io/badge/-pgvector-316192?style=flat-square)](https://github.com/pgvector/pgvector)
@@ -20,22 +21,19 @@ Building AI agents that replace manual work. Vendor lock-in-free, always. You ke
 ## Projects
 
 - 🔌 **[learn-mcp](https://github.com/muhammadwaheedairi/learn-mcp)** — step-by-step MCP server bootcamp: a multi-tenant sales server on Cloudflare Workers and Neon Postgres, with row-level security and search by meaning (pgvector) that cites its source or abstains. Works in Claude and ChatGPT
-- 💬 **[customer-support-agent](https://github.com/muhammadwaheedairi/customer-support-agent)** — Next.js + Clerk frontend for the support Digital FTE
-- 🧠 **[Personal-AI-Employee](https://github.com/muhammadwaheedairi/Personal-AI-Employee)** — local-first AI Employee for emails, finances, and tasks
-- 🦾 **[hackathon_textbook_ai_robotics](https://github.com/muhammadwaheedairi/hackathon_textbook_ai_robotics)** — AI-robotics portfolio: ROS 2, Gazebo, NVIDIA Isaac
-- 🎨 **[Portrait-Frontend-Clone](https://github.com/muhammadwaheedairi/Portrait-Frontend-Clone)** — pixel-perfect frontend clone
-- 🎙️ **[superwhisper-clone](https://github.com/muhammadwaheedairi/superwhisper-clone)** — Superwhisper landing page clone with a frontend AI demo
+- 💬 **[customer-support-agent](https://github.com/muhammadwaheedairi/customer-support-agent)** — FlowSync AI Customer Support Agent: a full-stack support system (Next.js + FastAPI) that answers customers with the OpenAI Agents SDK and Corrective RAG (Cohere + Qdrant), with Clerk auth, an admin dashboard and GDPR erasure
+- 🤖 **[Multi-Channel Support Agent](https://github.com/muhammadwaheedairi/Multi-Channel-Customer-Success-Agent)** — Digital FTE for customer support across Email (Gmail API), WhatsApp (Twilio) and a Next.js web form: OpenAI Agents SDK on FastAPI, pgvector semantic search, sentiment-based escalation, Kafka event streaming and Kubernetes-ready deployment
+- 🧠 **[Personal-AI-Employee](https://github.com/muhammadwaheedairi/Personal-AI-Employee)** — Platinum-tier autonomous Digital FTE built with Claude Code and Obsidian: watches Gmail and WhatsApp, posts to LinkedIn, X and Facebook, and handles Odoo accounting through 7 MCP servers and 14 agent skills, with human approval before anything is sent
+- 🛍️ **[OutfitPlus](https://github.com/muhammadwaheedairi/outfit-plus-v2)** — full-stack fashion ecommerce store (Next.js 16, Sanity CMS, Clerk, Neon Postgres + Drizzle, Stripe, Resend) built as a ready-to-sell template for local fashion businesses · [Live demo](https://outfit-plus-v2.vercel.app)
+- 🦾 **[hackathon_textbook_ai_robotics](https://github.com/muhammadwaheedairi/hackathon_textbook_ai_robotics)** — RAG chatbot for an AI-native Physical AI & Humanoid Robotics textbook: Cohere embeddings, Qdrant vector search and an OpenRouter LLM behind FastAPI, ingesting the live site and answering with source URLs and confidence scores · [Live demo](https://muhammadwaheedairi.github.io/hackathon_textbook_ai_robotics/)
 
 ## GitHub Activity
 
 ![](https://ghchart.rshah.org/muhammadwaheedairi)
 
-## What I'm Doing
+## 🔭 Currently Building
 
-- Building Digital FTEs that replace manual, repetitive work
-- Learning to build production MCP servers: multi-tenant data, row-level security, and answers that cite their sources
-- Shipping in public and documenting the process
-- Rapid prototyping — full AI applications in days, not months
+- **[learn-mcp](https://github.com/muhammadwaheedairi/learn-mcp)** — CCDV-F Bootcamp Part I: building multi-tenant remote MCP servers and MCP Apps for Claude and ChatGPT on Cloudflare Workers, Neon and Better Auth
 
 ## Connect
 
@@ -48,4 +46,4 @@ Building AI agents that replace manual work. Vendor lock-in-free, always. You ke
 
 ---
 
-> "Ship beats perfect." Build tools that solve real problems, then hand over the keys, your code, your data, your servers.
+> "Ship beats perfect." Build tools that solve real problems.
