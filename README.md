@@ -16,8 +16,9 @@ I build AI agents, MCP servers and RAG systems that take over repetitive support
 [![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://docs.python.org/3/)
 [![OpenAI](https://img.shields.io/badge/-OpenAI_Agents_SDK-412991?style=flat-square&logo=openai&logoColor=white)](https://openai.github.io/openai-agents-python/)
 [![MCP](https://img.shields.io/badge/-MCP-orange?style=flat-square)](https://gofastmcp.com/)
-
 [![Cloudflare Workers](https://img.shields.io/badge/-Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)](https://developers.cloudflare.com/workers/)
+
+
 [![Neon](https://img.shields.io/badge/-Neon-00E599?style=flat-square&logoColor=black)](https://neon.com/docs)
 [![pgvector](https://img.shields.io/badge/-pgvector-316192?style=flat-square)](https://github.com/pgvector/pgvector)
 [![Qdrant](https://img.shields.io/badge/-Qdrant-DC244C?style=flat-square)](https://qdrant.tech/documentation/)
