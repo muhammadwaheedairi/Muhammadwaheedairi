@@ -10,14 +10,17 @@ Building AI agents that replace manual work. Vendor lock-in-free, always. You ke
 [![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://docs.python.org/3/)
 [![OpenAI](https://img.shields.io/badge/-OpenAI_Agents_SDK-412991?style=flat-square&logo=openai&logoColor=white)](https://openai.github.io/openai-agents-python/)
 [![MCP](https://img.shields.io/badge/-MCP-orange?style=flat-square)](https://gofastmcp.com/)
+[![Cloudflare Workers](https://img.shields.io/badge/-Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)](https://developers.cloudflare.com/workers/)
+[![Neon](https://img.shields.io/badge/-Neon-00E599?style=flat-square&logoColor=black)](https://neon.com/docs)
+[![pgvector](https://img.shields.io/badge/-pgvector-316192?style=flat-square)](https://github.com/pgvector/pgvector)
 [![Qdrant](https://img.shields.io/badge/-Qdrant-DC244C?style=flat-square)](https://qdrant.tech/documentation/)
 [![CLI](https://img.shields.io/badge/-CLI-000000?style=flat-square&logo=gnu-bash&logoColor=white)](https://en.wikipedia.org/wiki/Command-line_interface)
 [![Claude Code](https://img.shields.io/badge/-Claude_Code-DA7756?style=flat-square)](https://docs.claude.com/en/docs/claude-code/overview)
 
 ## Projects
 
+- 🔌 **[learn-mcp](https://github.com/muhammadwaheedairi/learn-mcp)** — step-by-step MCP server bootcamp: a multi-tenant sales server on Cloudflare Workers and Neon Postgres, with row-level security and search by meaning (pgvector) that cites its source or abstains. Works in Claude and ChatGPT
 - 💬 **[customer-support-agent](https://github.com/muhammadwaheedairi/customer-support-agent)** — Next.js + Clerk frontend for the support Digital FTE
-- 🤖 **[Multi-Channel-Customer-Success-Agent](https://github.com/muhammadwaheedairi/Multi-Channel-Customer-Success-Agent)** — Digital FTE for customer support across Email, WhatsApp, and Web
 - 🧠 **[Personal-AI-Employee](https://github.com/muhammadwaheedairi/Personal-AI-Employee)** — local-first AI Employee for emails, finances, and tasks
 - 🦾 **[hackathon_textbook_ai_robotics](https://github.com/muhammadwaheedairi/hackathon_textbook_ai_robotics)** — AI-robotics portfolio: ROS 2, Gazebo, NVIDIA Isaac
 - 🎨 **[Portrait-Frontend-Clone](https://github.com/muhammadwaheedairi/Portrait-Frontend-Clone)** — pixel-perfect frontend clone
@@ -30,6 +33,7 @@ Building AI agents that replace manual work. Vendor lock-in-free, always. You ke
 ## What I'm Doing
 
 - Building Digital FTEs that replace manual, repetitive work
+- Learning to build production MCP servers: multi-tenant data, row-level security, and answers that cite their sources
 - Shipping in public and documenting the process
 - Rapid prototyping — full AI applications in days, not months
 
