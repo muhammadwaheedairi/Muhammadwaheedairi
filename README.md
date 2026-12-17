@@ -8,6 +8,8 @@ I build AI agents, MCP servers and RAG systems that take over repetitive support
 
 </div>
 
+<div align="center">
+  
 [![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/docs/)
 [![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white)](https://nextjs.org/docs)
 [![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org/docs/)
@@ -21,6 +23,8 @@ I build AI agents, MCP servers and RAG systems that take over repetitive support
 [![Qdrant](https://img.shields.io/badge/-Qdrant-DC244C?style=flat-square)](https://qdrant.tech/documentation/)
 [![CLI](https://img.shields.io/badge/-CLI-000000?style=flat-square&logo=gnu-bash&logoColor=white)](https://en.wikipedia.org/wiki/Command-line_interface)
 [![Claude Code](https://img.shields.io/badge/-Claude_Code-DA7756?style=flat-square)](https://docs.claude.com/en/docs/claude-code/overview)
+
+</div>
 
 ## Projects
 
