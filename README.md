@@ -1,8 +1,12 @@
+<div align="center">
+
 # Hi, I'm Waheed 👋
 
 📍 **Karachi ↔ Pakistan** | 💻 **Full-Stack Developer** | 🤖 **AI Agent Developer**
 
 I build AI agents, MCP servers and RAG systems that take over repetitive support, sales and back-office work. They answer from your own data and show their sources.
+
+</div>
 
 [![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/docs/)
 [![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white)](https://nextjs.org/docs)
