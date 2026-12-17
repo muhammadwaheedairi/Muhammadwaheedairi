@@ -46,4 +46,4 @@ I build AI agents, MCP servers and RAG systems that take over repetitive support
 
 ---
 
-> Ship beats perfect." Build tools that solve real problems.
+> "Ship beats perfect." Build tools that solve real problems.
